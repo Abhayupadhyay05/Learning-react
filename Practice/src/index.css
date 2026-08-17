@@ -1,0 +1,13 @@
+* {
+  background-color: black;
+  color: aliceblue;
+}
+button{
+  background-color: black;
+  color: aliceblue;
+  border: 1px solid aliceblue;
+  size: 100px;
+  width: 140px;
+  height: 40px;
+  cursor: pointer;
+}

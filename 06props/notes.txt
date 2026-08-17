@@ -1,0 +1,91 @@
+What are Props?
+
+👉 Props = data passed from one component to another
+
+Think like this:
+
+🧠 Props = function arguments (parameters)
+
+🔹 Simple Analogy
+
+Imagine a function: in js
+
+function greet(name) {
+  return "Hello " + name;
+}
+
+👉 Here name is input
+
+Now same thing in React:
+
+function Hello(props) {
+  return <h1>Hello {props.name}</h1>;
+}
+
+👉 props.name is the data coming from outside
+
+🔹 How to Use Props (Step by Step)
+1. Create Component
+function Hello(props) {
+  return <h1>Hello {props.name}</h1>;
+}
+2. Pass Data (Props)
+function App() {
+  return <Hello name="Abhay" />;
+}
+🔹 Output
+
+👉 Hello Abhay
+
+🔹 Important Concept 💡
+
+👉 Data flows one way (Parent ➝ Child)
+
+App (parent)
+   ↓ props
+Hello (child)
+🔹 Multiple Props Example
+function User(props) {
+  return (
+    <div>
+      <h2>Name: {props.name}</h2>
+      <p>Age: {props.age}</p>
+    </div>
+  );
+}
+<User name="Abhay" age={20} />
+🔹 Shortcut (Destructuring) 🔥
+
+Instead of writing props.name again and again:
+
+function User({ name, age }) {
+  return (
+    <div>
+      <h2>{name}</h2>
+      <p>{age}</p>
+    </div>
+  );
+}
+
+👉 Cleaner and professional way
+
+🔹 Golden Rule ⭐
+
+👉 Props are READ-ONLY (you cannot change them)
+
+❌ Wrong:
+
+props.name = "Rahul";
+🔹 One-Line Summary
+
+👉 Props = data you pass to components to make them dynamic
+
+🔹 Real-Life Example
+function Button({ text }) {
+  return <button>{text}</button>;
+}
+
+<Button text="Login" />
+<Button text="Signup" />
+
+👉 Same component, different output → this is the power of props
